@@ -280,10 +280,11 @@ elif page == "🤖 AI Recommender":
         if not mood.strip():
             st.warning("Please describe what you'd like to watch.")
         else:
-            with st.spinner("Asking Gemini for recommendations …"):
+            with st.spinner("Asking AI for recommendations …"):
                 try:
                     result = get_mood_recommendations(df, mood)
-                    st.markdown("### 🎯 Gemini's Picks")
+                    st.markdown("### 🎯 AI's Picks")
+
                     st.markdown(result)
                 except ValueError as e:
                     st.error(str(e))
